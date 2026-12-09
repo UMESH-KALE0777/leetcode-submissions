@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/2747-count-zero-request-servers) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/1357-apply-discount-every-n-orders) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2301-match-substring-after-replacement](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -492,4 +495,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/UMESH-KALE0777/leetcode-submissions/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
